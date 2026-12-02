@@ -1,0 +1,4 @@
+numpy==2.5.5
+# visuals: pygame-ce is a drop-in fork of pygame (still `import pygame`) with Python 3.14 wheels;
+# plain pygame does not build on 3.14. Do not install both, they conflict.
+pygame-ce==2.5.8
